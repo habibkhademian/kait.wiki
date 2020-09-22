@@ -9,11 +9,8 @@
 
 
 
-{Https://en.wikipedia.org/wiki/Hang_gliding}
 
 
-
-
-https://en.wikipedia.org/wiki/Hang_gliding
+                      https://en.wikipedia.org/wiki/Hang_gliding
 
 خادمیان
