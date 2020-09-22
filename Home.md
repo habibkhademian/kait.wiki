@@ -1,7 +1,7 @@
                                     Welcome to the kait wiki!
 
 
-Https://fe.wikipedia.org/wiki/کایت سواری
+https://fe.wikipedia.org/wiki/کایت سواری
 
  
                        خوش امدید به پروژه کایت .بزودی تکمیل میگردد
