@@ -1,8 +1,7 @@
                                     Welcome to the kait wiki!
 
 
-                           https://en.wikipedia.org/wiki/Hang_gliding    
-
+Https://fe.wikipedia.org/wiki/کایت سواری
 
  
                        خوش امدید به پروژه کایت .بزودی تکمیل میگردد
